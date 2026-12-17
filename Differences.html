@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            background-color: #000000;
+            color: aliceblue;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align: center;">
+         <div class="toolbar">
+            <button class="active" onclick="show('home', this)">Home</button>
+            <button onclick="show('area1', this)">More Information</button>
+            <button onclick="show('area2', this)">Apply</button>
+            <button onclick="show('area3', this)">Contact Us</button>
+            <button onclick="show('area4', this)">Our Teams</button>
+            <button onclick="show('area5', this)">Partnerships</button>
+         </div>
+
+            <div id="home" class="content">
+                <h1>Welcome to the Atlas Security Network!</h1>
+                <p>In this page everything about ASN will be explained. All information will be provided in a clear and concise manner.</p>
+                <img src="asn.jpg" alt="Atlas Security Network Logo" style="width: 400px; height: 400px;">
+            </div>
+
+            <div id="area1" class="content" style="display: none;">
+                <h1>More Information</h1>
+                <p>This team is for a fact on <a href="https://www.roblox.com/" target="_blank">Roblox</a></p>
+                <p>In the game called <a href="https://www.roblox.com/games/2534724415/Emergency-Response-Liberty-County" target="_blank">ER:LC</a></p>
+                <br><p>This team was founded back in 2025 to serve and protect all 
+                    Private and if possible public servers from any kind
+                    Of:
+                    <p>1. Hackers </p>
+                    <p>2. Corrupted staff members</p>
+                    <p>3. Any other malicious activity that can harm the server</p>
+                    <p>4. And to provide a safe and secure environment for all users</p>
+                <br><p>Our team is dedicated to maintaining the integrity and safety of our community.</p>
+                    <p>Going into Public and private servers to assist users and maintain security.</p>
+                    <p>One of of our main goals is to ensure a positive and secure experience for all users.</p>
+                    <p>As of now we are always looking for new members to join our team.</p>
+                    <p>And because we believe in the power of community, we encourage all users to get involved and help us make our servers a better place.</p>
+                    <p>We are also open to partnerships with other servers, as we believe that collaboration is key to achieving our goals.</p>
+            </div>
+            
+            <div id="area2" class="content" style="display: none;">
+                <h1>Apply</h1>
+                <p>Information about applying to the team will be provided here.</p>
+                <p>Once you fill out your application, feel free to submit it for review.</p>
+                <p>Once our personnel can, they will take a look at your application and update you on its status.</p>
+                <p>During that period of time, there are some rules:</p><br>
+                    <p>Rule 1: Do not use and type of AI. We do check all applications.</p>
+                    <p>Rule 2: Must have have Melonly and Discord accounts to apply and be accepted.</p>
+                    <p>Rule 3: Any false information provided may result in disqualification.</p>
+                    <p>Rule 4: Do not open any tickets or directly message our staff regarding your application status.</p><br>
+                <a href="https://melonly.com/forms/7489941842130112512" target="_blank">Click here to apply</a>
+                <h1>APPLICATION STATUS: OPEN AND ACCEPTING</h1>
+            </div>
+
+            <div id="area3" class="content" style="display: none;">
+                <h1>Contact Us</h1>
+                <p>If you have any questions or concerns, please feel free to reach out to us.</p>
+                <p>You can contact us through our Discord server or by messaging our staff members directly.</p>
+                <a href="https://discord.gg/rtm6MmQ5R" target="_blank">Click here to join our server</a>
+                <p>If the links provided are not working, please contact an ASN member for help</p>
+                <p>First in command: <a href="https://discord.com/users/1270708761648173171" target="_blank">Wofly</a></p>
+                <p>Second in command: <a href="https://discord.com/users/1185743281267683348" target="_blank">Sharky</a></p>
+                <p>Third in command: <a href="https://discord.com/users/1441820996721184919" target="_blank">Jordan</a></p>
+                <p>Fourth in command: <a href="https://discord.com/users/604677817124519969" target="_blank">Bart</a></p>
+                <p>High Ranking Member: <a href="https://discord.com/users/941574799317143563" target="_blank">Pugs</a></p>
+                <h1><a href="https://www.gmail.com/mailto:asn.high.command@gmail.com" target="_blank">Email Us</a></h1>
+            </div>
+
+            <div id="area4" class="content" style="display: none;">
+                <h1>Our Teams</h1>
+                <p>1.Viper-9 || "Bats" (Accepting)</p>
+                <p>2.Phoenix-1 || "Rangers" (Accepting)</p>
+                <p>3.ID & Warsaw (Accepting)</p>
+                <p>4.ID | Intelligence Department Ailstor (Accepting)</p>
+                <p>5.Beta-7 || "Warsaw" (Accepting)</p>
+                <p>6.K-9 || Wardogs (Accepting)</p>
+                <p>7.Depth Strike-6 || "Wake" (Accepting)</p><br>
+
+                <h1>Chain Of Command</h1>
+                <p>1. Atlas High Command</p>
+                <p>2. High Rank</p>
+                <p>3. All of teams</p>
+                <p>4. Clearance 4</p>
+                <p>5. Clearance 3</p>
+                <p>6. Clearance 2</p>
+                <p>7. Clearance 1</p>
+            </div>
+
+            <div id="area5" class="content" style="display: none;">
+                <h1>Partnerships</h1>
+                <p>Active partnerships will be listed here.</p>
+                <p>1. <a href="https://discord.gg/J6E7tEAWG" target="_blank">bdhrp</a></p>
+                <p>2. <i>Awaiting Servers</i></p>
+                <p>3. <i>Awaiting Servers  </i></p>
+            </div>
+
+         <script>
+            function show(sectionId, button) {
+                // Hide all content sections
+                var contents = document.getElementsByClassName('content');
+                for (var i = 0; i < contents.length; i++) {
+                    contents[i].style.display = 'none';
+                }
+
+                // Show the selected section
+                document.getElementById(sectionId).style.display = 'block';
+
+                // Update button active state
+                var buttons = document.querySelectorAll('.toolbar button');
+                buttons.forEach(function(btn) {
+                    btn.classList.remove('active');
+                });
+                button.classList.add('active');
+            }
+        </script>
+    </div>
+</body>
+</html>
